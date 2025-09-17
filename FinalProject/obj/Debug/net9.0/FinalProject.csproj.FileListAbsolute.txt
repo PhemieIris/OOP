@@ -1,0 +1,14 @@
+E:\File\OOP\FinalProject\bin\Debug\net9.0\FinalProject.exe
+E:\File\OOP\FinalProject\bin\Debug\net9.0\FinalProject.deps.json
+E:\File\OOP\FinalProject\bin\Debug\net9.0\FinalProject.runtimeconfig.json
+E:\File\OOP\FinalProject\bin\Debug\net9.0\FinalProject.dll
+E:\File\OOP\FinalProject\bin\Debug\net9.0\FinalProject.pdb
+E:\File\OOP\FinalProject\obj\Debug\net9.0\FinalProject.GeneratedMSBuildEditorConfig.editorconfig
+E:\File\OOP\FinalProject\obj\Debug\net9.0\FinalProject.AssemblyInfoInputs.cache
+E:\File\OOP\FinalProject\obj\Debug\net9.0\FinalProject.AssemblyInfo.cs
+E:\File\OOP\FinalProject\obj\Debug\net9.0\FinalProject.csproj.CoreCompileInputs.cache
+E:\File\OOP\FinalProject\obj\Debug\net9.0\FinalProject.dll
+E:\File\OOP\FinalProject\obj\Debug\net9.0\refint\FinalProject.dll
+E:\File\OOP\FinalProject\obj\Debug\net9.0\FinalProject.pdb
+E:\File\OOP\FinalProject\obj\Debug\net9.0\FinalProject.genruntimeconfig.cache
+E:\File\OOP\FinalProject\obj\Debug\net9.0\ref\FinalProject.dll
